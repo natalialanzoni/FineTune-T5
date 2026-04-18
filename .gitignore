@@ -1,0 +1,41 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Raw homework archives
+hw4.zip
+hw4_report_template.zip
+
+# Homework data (not published)
+release/part-2/data/
+release/part-2/records/*.pkl
+release/part-2/results/*.sql
+release/part-2/results/*.pkl
+
+# Training artifacts
+release/part-2/checkpoints/
+release/part-2/logs/
+release/part-1/checkpoints/
+release/part-1/out_*.txt
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.toc
+*.bbl
+*.blg
